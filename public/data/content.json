@@ -1,0 +1,41 @@
+{
+  "hero": {
+    "greeting": "Hi there! 👋",
+    "tagline": "Welcome to a clean, minimal starter built with React + Tailwind.",
+    "cta": "Get Started"
+  },
+  "cards": [
+    {
+      "id": 1,
+      "title": "Fast & Lightweight",
+      "description": "Powered by Vite for instant hot-reload and blazing-fast production builds.",
+      "icon": "⚡"
+    },
+    {
+      "id": 2,
+      "title": "Styled with Tailwind",
+      "description": "Utility-first CSS keeps your components clean, consistent, and responsive.",
+      "icon": "🎨"
+    },
+    {
+      "id": 3,
+      "title": "React 18",
+      "description": "Concurrent rendering, automatic batching, and all the latest React features.",
+      "icon": "⚛️"
+    },
+    {
+      "id": 4,
+      "title": "Easy to Extend",
+      "description": "A minimal, well-structured foundation — ready for your next big idea.",
+      "icon": "🚀"
+    }
+  ],
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "#about" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "footer": {
+    "copy": "© 2026 Hi App. Built with React + Tailwind."
+  }
+}
